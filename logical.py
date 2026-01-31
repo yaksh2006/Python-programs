@@ -1,0 +1,7 @@
+a=int(input("Enter the number a: "))
+b=int(input("Enetr the number b: "))
+print("The number a is :",a)
+print("The number b is :",b)
+print(a+b)
+print("The remainder is ",a%b)
+print("The Quotient is ",a//b)
